@@ -1,4 +1,1 @@
- HEAD
-cout  "gjhasgdfjk" endl;
-cout  "gjhahgdfghfsgdfjk"  endl;
- test6
+Line from test7
